@@ -33,7 +33,15 @@ export default function TopBanner() {
           className="shrink-0 transition-opacity hover:opacity-80"
           aria-label="AM Consulting — amconsultingai.com"
         >
-          <img src={AM_LOGO} alt="AM Consulting" className="h-8 md:h-9 w-auto object-contain" />
+          <img
+            src={AM_LOGO}
+            alt="AM Consulting"
+            className="h-8 md:h-9 w-auto object-contain"
+            style={{
+              filter:
+                "brightness(2.1) contrast(1.05) saturate(1.2) drop-shadow(0 0 7px rgba(56,189,248,0.4))",
+            }}
+          />
         </a>
 
         {/* Beat navigation (mirrors the floating rail) */}
