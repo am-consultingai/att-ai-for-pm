@@ -30,17 +30,13 @@ export default function TopBanner() {
           href={AM_URL}
           target="_blank"
           rel="noreferrer"
-          className="shrink-0 transition-opacity hover:opacity-80"
+          className="shrink-0 flex items-center bg-white rounded-lg px-3 py-1.5 shadow-sm ring-1 ring-white/10 transition-all hover:opacity-90"
           aria-label="AM Consulting — amconsultingai.com"
         >
           <img
             src={AM_LOGO}
             alt="AM Consulting"
-            className="h-8 md:h-9 w-auto object-contain"
-            style={{
-              filter:
-                "brightness(2.1) contrast(1.05) saturate(1.2) drop-shadow(0 0 7px rgba(56,189,248,0.4))",
-            }}
+            className="h-6 md:h-7 w-auto object-contain"
           />
         </a>
 
